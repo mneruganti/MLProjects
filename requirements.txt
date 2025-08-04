@@ -1,0 +1,56 @@
+# Core scientific stack
+numpy
+scipy
+pandas
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Jupyter + IPython
+jupyter
+notebook
+ipykernel
+
+# Deep learning
+tensorflow
+torch
+torchvision
+torchaudio
+
+# Model explanation and interpretability
+shap
+lime
+
+# NLP tools
+nltk
+spacy
+transformers
+gensim
+
+# Data I/O
+# openpyxl
+# pyyaml
+# joblib
+
+# Model serialization and experiment tracking
+# mlflow
+# dvc
+
+# Hyperparameter tuning
+# optuna
+# scikit-optimize
+
+# Image handling (for CV projects)
+# opencv-python
+# Pillow
+
+# Web scraping (sometimes needed for data gathering)
+requests
+# beautifulsoup4
+
+# Misc
+tqdm
+python-dotenv
